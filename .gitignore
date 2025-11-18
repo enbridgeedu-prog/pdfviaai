@@ -1,1 +1,11 @@
-[PASTE THE .gitignore CONTENT FROM ABOVE]
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env
+models/cache/
+data/uploads/
+.DS_Store
