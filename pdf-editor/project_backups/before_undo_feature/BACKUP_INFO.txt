@@ -1,0 +1,24 @@
+PDF EDITOR PROJECT BACKUP
+=========================
+Backup Name: before_undo_feature
+Created: 13 كانون الأول, 2025 CET 12:01:59 ص
+Project: PDFviaAI Editor
+Location: /home/benutzer1/pdfviaai/pdf-editor
+
+CONTENTS:
+- src/ (Source code)
+- package.json (Dependencies)
+- public/ (Static files)
+- Backup info (this file)
+
+RESTORE INSTRUCTIONS:
+1. Stop any running servers (Ctrl+C)
+2. Run: cd ~/pdfviaai/pdf-editor
+3. Run: ./restore_project.sh before_undo_feature
+
+OR manually:
+1. Copy files from /home/benutzer1/pdfviaai/pdf-editor/project_backups/before_undo_feature to project root
+2. Run: npm install
+
+FILE COUNT:
+13 files backed up
