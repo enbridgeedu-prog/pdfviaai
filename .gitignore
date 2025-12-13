@@ -9,3 +9,4 @@ env/
 models/cache/
 data/uploads/
 .DS_Store
+*.backup
